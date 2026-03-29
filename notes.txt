@@ -1,0 +1,7 @@
+This is my project for the CodeRefinery Git workshop.
+I am learning version control using Git and GitHub.
+
+Topics covered:
+- Commits and branches
+- Forking repositories
+- Sharing projects online
